@@ -17,7 +17,7 @@ import {
   PlonkImplementer,
 } from "@solarity/zkit";
 
-import { normalizePublicSignals, denormalizePublicSignals } from "../helpers.js";
+import { normalizePublicSignals, denormalizePublicSignals } from "../helpers";
 
 export type PrivateMatrixGroth16 = {
   a: NumberLike[][];

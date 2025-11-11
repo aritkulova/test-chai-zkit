@@ -1,10 +1,9 @@
 import type { HardhatUserConfig } from "hardhat/config";
 
-import _config from "../../hardhat.config";
+import zkit from "test-hardhat-zkit";
 
 const config: HardhatUserConfig = {
-  ..._config,
-  plugins: [],
+  plugins: [zkit],
   solidity: {
     version: "0.8.20",
     settings: {

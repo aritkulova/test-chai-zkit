@@ -34,7 +34,6 @@ describe("constraints", () => {
 
     describe("above", () => {
       it("should pass with circuitZKit obj", async () => {
-        console.log(1);
         await expect(matrix).constraints.above(6);
       });
 

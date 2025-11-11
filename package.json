@@ -1,6 +1,6 @@
 {
   "name": "@tawny0wl/test-chai-zkit",
-  "version": "0.4.0",
+  "version": "0.4.2",
   "license": "MIT",
   "author": "Distributed Lab",
   "readme": "README.md",
@@ -19,8 +19,12 @@
     "assertions",
     "zkp"
   ],
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "type": "module",
   "scripts": {
     "prepare": "husky",
     "build": "tsc",
@@ -40,14 +44,13 @@
     "snarkjs": "0.7.5"
   },
   "peerDependencies": {
-    "@solarity/hardhat-zkit": "file:../hardhat-zkit",
+    "test-hardhat-zkit": "0.0.1",
     "@solarity/zkit": ">=0.3.7 <0.4.0",
-    "chai": "^5.0.0",
-    "hardhat": "^3.0.7"
+    "chai": "^5.0.0"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.0",
-    "@solarity/hardhat-zkit": "file:../hardhat-zkit",
+    "test-hardhat-zkit": "0.0.1",
     "@solarity/zkit": "^0.3.7",
     "@types/chai": "^4.3.20",
     "@types/chai-as-promised": "^8.0.2",
@@ -62,6 +65,5 @@
     "prettier": "^3.2.5",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5"
-  },
-  "type": "module"
+  }
 }

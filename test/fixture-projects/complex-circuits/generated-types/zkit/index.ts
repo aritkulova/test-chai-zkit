@@ -3,7 +3,7 @@
 /* tslint:disable */
 /* eslint-disable */
 
-import * as Core from "./core/index.js";
+import * as Core from "./core";
 export { Core };
-export * from "./core/Matrix.js";
-export * from "./core/NoInputs.js";
+export * from "./core/Matrix";
+export * from "./core/NoInputs";
